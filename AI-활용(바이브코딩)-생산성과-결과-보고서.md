@@ -324,6 +324,5 @@ function showElement(el) {
 
 ---
 
-**작성일**: 2025년 12월 19일  
 **작성 도구**: GitHub Copilot (Claude Opus 4.5)  
 **프로젝트**: Medicine Manager
